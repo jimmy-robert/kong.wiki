@@ -1,12 +1,12 @@
 - [ ] kong_starter
-    - [ ] kong_core
+    - [ ] kong
     - [ ] kong_store
     - [ ] kong_router
     - [ ] kong_resources
     - [ ] kong_logger
     - [ ] kong_serializer
     - [ ] kong_network
-- [ ] kong_core
+- [ ] kong
     - [ ] App
     - [ ] Injection
         - [ ] Provider
