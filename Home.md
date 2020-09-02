@@ -57,3 +57,4 @@
     - [ ] Logs
         - [ ] Sessions
         - [ ] Logs
+    - [ ] Debug
